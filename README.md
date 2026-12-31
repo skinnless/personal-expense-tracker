@@ -1,4 +1,4 @@
-# Personal Expense Tracker v0.1
+# Personal Expense Tracker v0.2
 
 A console-based Python application for tracking personal expenses.
 
@@ -9,6 +9,8 @@ A console-based Python application for tracking personal expenses.
 - Calculate total expenses.
 - Calculate expenses by category.
 - Validate user input.
+- Reading and saving data in json file. (expenses.json)
+- Export data to csv file (expenses.csv) (Option 5 in menu)
 
 ## Requirements
 
@@ -23,8 +25,7 @@ python3 expense_tracker.py
 
 ## Limitations
 
-Expenses are stored in memory and are lost when
-the application exits.
+Expense amounts are stored as floating-point numbers (float), which may introduce rounding errors. The application is intended for educational purposes and is not suitable for precise financial calculations.
 
 ## Technologies
 
